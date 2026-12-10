@@ -42,6 +42,9 @@ h1 {
     cursor: pointer;
 }
 
-.gallery img:hover {
+.gallery img:hover,
+.gallery img:focus {
     border-color: blue;
+    outline: 3px solid blue;
+    outline-offset: 3px;
 }
