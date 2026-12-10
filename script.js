@@ -1,6 +1,6 @@
 
 function upDate(previewPic) {
-    console.log("Mouse over an image!");
+    console.log("Mouse over or keyboard focus!");
 
     console.log(previewPic.alt);
     console.log(previewPic.src);
@@ -19,3 +19,15 @@ function undo() {
 
     image.textContent = "Hover over an image below to display here";
 }
+
+function addTabindex() {
+    console.log("Page loaded!");
+
+    let images = document.querySelectorAll(".gallery img");
+
+    for (let i = 0; i < images.length; i++) {
+        images[i].setAttribute("tabindex", "0");
+    }
+}
+
+window.onload = addTabindex;
