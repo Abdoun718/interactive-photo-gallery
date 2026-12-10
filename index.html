@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <h1>Interactive Photo Gallery</h1>
+
+    <div id="image">
+        Hover over an image below to display here
+    </div>
+
+    <div class="gallery">
+
+        <img src="photo1.jpg" alt="Beautiful nature"
+             onmouseover="upDate(this)" onmouseleave="undo()">
+
+        <img src="photo2.jpg" alt="Beautiful flowers"
+             onmouseover="upDate(this)" onmouseleave="undo()">
+
+        <img src="photo3.jpg" alt="Beautiful beach"
+             onmouseover="upDate(this)" onmouseleave="undo()">
+
+        <img src="photo4.jpg" alt="Beautiful mountains"
+             onmouseover="upDate(this)" onmouseleave="undo()">
+
+        <img src="photo5.jpg" alt="Beautiful sunset"
+             onmouseover="upDate(this)" onmouseleave="undo()">
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
